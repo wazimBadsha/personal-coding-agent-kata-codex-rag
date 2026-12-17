@@ -1,0 +1,6 @@
+{
+  "name": "Codex IDE",
+  "description": "An integrated development environment for managing Codex Kata Profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
